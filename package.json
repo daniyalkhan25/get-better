@@ -1,0 +1,24 @@
+{
+  "name": "your-code-is-ass",
+  "displayName": "Your Code Is ASS",
+  "description": "Roasts you every time your terminal command fails.",
+  "version": "1.0.0",
+  "publisher": "bozo",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {},
+  "scripts": {
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^2.32.0"
+  }
+}
